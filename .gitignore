@@ -1,0 +1,10 @@
+# build outputs
+/build/
+*.blend
+*.blend1
+city_model/maps/
+city_model/load_data.json
+
+__pycache__/
+*.pyc
+.DS_Store
